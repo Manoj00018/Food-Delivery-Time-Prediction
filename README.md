@@ -5,8 +5,6 @@ who is delivering it, how far it has to travel, the weather, traffic, time of da
 and more. Framed as a **supervised regression** problem and solved end-to-end, from
 raw messy data to a saved model ready for inference.
 
-> 📺 **Video walkthrough:** _add your YouTube link here_
-
 ---
 
 ## Results
@@ -46,10 +44,6 @@ The dataset contains historical food-delivery orders with features such as the
 delivery person's age and rating, restaurant and delivery coordinates, weather,
 road-traffic density, vehicle type, order type, festival flag, and city type.
 The target is `Time_taken(min)`.
-
-> _Add the dataset source/link here (e.g. the Kaggle page you downloaded it from)._
-> Place the CSV in the repo (or a `data/` folder) and update the load path at the top
-> of the notebook.
 
 ---
 
